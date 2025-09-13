@@ -1,0 +1,774 @@
+header {
+  width: 100%;
+  height: 175px;
+  box-shadow: 0 1px 2px grey;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  background-color: white;
+  .banner {
+    width: 100%;
+    height: 60px;
+    img {
+      width: inherit;
+      height: inherit;
+      object-fit: cover;
+    }
+  }
+  .register {
+    width: inherit;
+    height: 70px;
+    display: flex;
+    flex-flow: row wrap;
+    .register_logo {
+      width: 15%;
+      height: inherit;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding-left: 20px;
+    }
+    .register_search {
+      width: 65%;
+      height: inherit;
+      display: flex;
+      align-items: center;
+      padding-right: 20px;
+      position: relative;
+      input[type="text"] {
+        width: 600px;
+        height: 45px;
+        background-color: #f0f0f1;
+        border-radius: var(--borderRAdiusSmall);
+        padding-right: 60px;
+        &::placeholder {
+          font-family: var(--fontfamily);
+          color: #9e92b6;
+          font-size: 14px;
+        }
+      }
+      .register_search_logo {
+        position: absolute;
+        right: 40px;
+      }
+    }
+    .register_login {
+      width: 20px;
+      height: inherit;
+      display: flex;
+      flex-flow: row nowrap;
+      align-items: center;
+      column-gap: 20px;
+      .register__login__url {
+        width: 135px;
+        height: 38px;
+        border-radius: var(--borderRAdiusSmall);
+        border: 1px solid lightgray;
+        display: flex;
+        flex-flow: row wrap;
+        a {
+          width: inherit;
+          height: inherit;
+          display: flex;
+          /*flex-flow: row wrap;*/
+          align-items: center;
+          justify-content: center;
+          font-family: var(--fontfamily);
+          font-size: 12px;
+          color: #1b1b1b;
+          /*font-weight: bold;*/
+          text-decoration: none;
+          column-gap: 5px;
+
+          .register__login__url__line {
+            display: inline-block;
+            width: 2px;
+            height: 15px;
+            background-color: black;
+          }
+        }
+      }
+      .register_login_line {
+        width: 1px;
+        height: 30px;
+        background-color: black;
+      }
+    }
+  }
+  .menu {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    flex-flow: row nowrap;
+    .menu_right {
+      width: 80%;
+      height: inherit;
+      display: flex;
+      flex-flow: row nowrap;
+
+      nav {
+        width: 100%;
+        height: inherit;
+        display: flex;
+        flex-flow: row nowrap;
+        padding-right: 57px;
+        column-gap: 10px;
+
+        .menuhover {
+          .submenu {
+            display: none;
+            overflow: hidden;
+            width: 80vw;
+            height: 65vh;
+            background-color: #f0f0f1;
+            position: absolute;
+            z-index: 9999999;
+            top: 170px;
+            border-radius: 0 0 0 10px;
+            .submenu-right {
+              direction: ltr;
+              width: 25%;
+              height: 100%;
+             
+              overflow-y: scroll;
+
+              .submenu-right-item {
+                width: 100%;
+                height: 50px;
+                background-color: #f0f0f1;
+                transition: 300ms;
+                display: flex;
+                justify-content: flex-end;
+                align-items: center;
+                column-gap: 5px;
+                padding-right: 5px;
+                .submenu-sub-mobile {
+                  position: absolute;
+                  right: 25%;
+                  top: 0;
+                  width: 75%;
+                  height: 100%;
+                  overflow-y: scroll;
+                  display: none;
+                  .submenu-sub-mobile-center{
+                    width: 100%;
+                    .submenu-sub-mobile-center-top{
+                  
+
+                      width: 100%;
+                      height: 10%;
+                      text-align: right;
+                      padding: 10px;
+                      .submenu-sub-mobile-center-top-h{
+                        /* justify-content: flex-end; */
+                        font-family: yekan;
+                        font-size: 12px;
+                      }
+                    }
+                    .submenu-sub-mobile-center-bottom{
+                      width: 100%;
+                      display: flex;
+                      height: fit-content;
+                      .submenu-sub-mobile-center-bottom-item{
+                        width: 25%;
+                        height: fit-content;
+                        
+                        .submenu-sub-mobile-center-bottom-item-h{
+                          font-family: yekan;
+                          font-size: 14px;
+                          padding: 20px 10px ;
+                          text-align: right;
+                        }
+                        .submenu-sub-mobile-center-bottom-item-h-6{
+                          font-family: yekan;
+                          font-size: 12px;
+                          color: #1b1b1b;
+                          padding: 10px 5px;
+                          text-align: right;
+
+                        }
+
+                      }
+                    }
+                  }
+                }
+                .submenu-sub-kala {
+                  position: absolute;
+                  right: 25%;
+                  top: 0;
+                  width: 75%;
+                  height: 100%;
+                  display: none;
+                  overflow-y: scroll;
+                  .submenu-sub-kala-center{
+                    width: 100%;
+                    .submenu-sub-kala-center-top{
+                  
+
+                      width: 100%;
+                      height: 10%;
+                      text-align: right;
+                      padding: 10px;
+                      .submenu-sub-kala-center-top-h{
+                        /* justify-content: flex-end; */
+                        font-family: yekan;
+                        font-size: 12px;
+                      }
+                    }
+                    .submenu-sub-kala-center-bottom{
+                      width: 100%;
+                      display: flex;
+                      height: fit-content;
+                      .submenu-sub-kala-center-bottom-item{
+                        width: 25%;
+                        height: fit-content;
+                        
+                        .submenu-sub-kala-center-bottom-item-h{
+                          font-family: yekan;
+                          font-size: 14px;
+                          padding: 20px 10px ;
+                          text-align: right;
+                        }
+                        .submenu-sub-kala-center-bottom-item-h-6{
+                          font-family: yekan;
+                          font-size: 12px;
+                          color: #1b1b1b;
+                          padding: 10px 5px;
+                          text-align: right;
+
+                        }
+
+                      }
+                    }
+                  }
+                }
+                .submenu-sub-barghi {
+                  position: absolute;
+                  right: 25%;
+                  top: 0;
+                  width: 75%;
+                  height: 100%;
+                  display: none;
+                  overflow-y: scroll;
+                  .submenu-sub-barghi-center{
+                    width: 100%;
+                    .submenu-sub-barghi-center-top{
+                  
+
+                      width: 100%;
+                      height: 10%;
+                      text-align: right;
+                      padding: 10px;
+                      .submenu-sub-barghi-center-top-h{
+                        /* justify-content: flex-end; */
+                        font-family: yekan;
+                        font-size: 12px;
+                      }
+                    }
+                    .submenu-sub-barghi-center-bottom{
+                      width: 100%;
+                      display: flex;
+                      height: fit-content;
+                      .submenu-sub-barghi-center-bottom-item{
+                        width: 25%;
+                        height: fit-content;
+                        
+                        .submenu-sub-barghi-center-bottom-item-h{
+                          font-family: yekan;
+                          font-size: 14px;
+                          padding: 20px 10px ;
+                          text-align: right;
+                        }
+                        .submenu-sub-barghi-center-bottom-item-h-6{
+                          font-family: yekan;
+                          font-size: 12px;
+                          color: #1b1b1b;
+                          padding: 10px 5px;
+                          text-align: right;
+
+                        }
+
+                      }
+                    }
+                  }
+                }
+                .submenu-sub-book {
+                  position: absolute;
+                  right: 25%;
+                  top: 0;
+                  width: 75%;
+                  height: 100%;
+                  display: none;
+                  overflow-y: scroll;
+                  .submenu-sub-book-center{
+                    width: 100%;
+                    .submenu-sub-book-center-top{
+                  
+
+                      width: 100%;
+                      height: 10%;
+                      text-align: right;
+                      padding: 10px;
+                      .submenu-sub-book-center-top-h{
+                        /* justify-content: flex-end; */
+                        font-family: yekan;
+                        font-size: 12px;
+                      }
+                    }
+                    .submenu-sub-book-center-bottom{
+                      width: 100%;
+                      display: flex;
+                      height: fit-content;
+                      .submenu-sub-book-center-bottom-item{
+                        width: 25%;
+                        height: fit-content;
+                        
+                        .submenu-sub-book-center-bottom-item-h{
+                          font-family: yekan;
+                          font-size: 14px;
+                          padding: 20px 10px ;
+                          text-align: right;
+                        }
+                        .submenu-sub-book-center-bottom-item-h-6{
+                          font-family: yekan;
+                          font-size: 12px;
+                          color: #1b1b1b;
+                          padding: 10px 5px;
+                          text-align: right;
+
+                        }
+
+                      }
+                    }
+                  }
+                  
+                }
+                .submenu-sub-home {
+                  position: absolute;
+                  right: 25%;
+                  top: 0;
+                  width: 75%;
+                  height: 100%;
+                  display: none;
+                  overflow-y: scroll;
+                  .submenu-sub-home-center{
+                    width: 100%;
+                    .submenu-sub-home-center-top{
+                  
+
+                      width: 100%;
+                      height: 10%;
+                      text-align: right;
+                      padding: 10px;
+                      .submenu-sub-home-center-top-h{
+                        /* justify-content: flex-end; */
+                        font-family: yekan;
+                        font-size: 12px;
+                      }
+                    }
+                    .submenu-sub-home-center-bottom{
+                      width: 100%;
+                      display: flex;
+                      height: fit-content;
+                      .submenu-sub-home-center-bottom-item{
+                        width: 25%;
+                        height: fit-content;
+                        
+                        .submenu-sub-home-center-bottom-item-h{
+                          font-family: yekan;
+                          font-size: 14px;
+                          padding: 20px 10px ;
+                          text-align: right;
+                        }
+                        .submenu-sub-home-center-bottom-item-h-6{
+                          font-family: yekan;
+                          font-size: 12px;
+                          color: #1b1b1b;
+                          padding: 10px 5px;
+                          text-align: right;
+
+                        }
+
+                      }
+                    }
+                  }
+                }
+                .submenu-sub-fashion {
+                  position: absolute;
+                  right: 25%;
+                  top: 0;
+                  width: 75%;
+                  height: 100%;
+                  display: none;
+                  overflow-y: scroll;
+                  .submenu-sub-fashion-center{
+                    width: 100%;
+                    .submenu-sub-fashion-center-top{
+                  
+
+                      width: 100%;
+                      height: 10%;
+                      text-align: right;
+                      padding: 10px;
+                      .submenu-sub-fashion-center-top-h{
+                        /* justify-content: flex-end; */
+                        font-family: yekan;
+                        font-size: 12px;
+                      }
+                    }
+                    .submenu-sub-fashion-center-bottom{
+                      width: 100%;
+                      display: flex;
+                      height: fit-content;
+                      .submenu-sub-fashion-center-bottom-item{
+                        width: 25%;
+                        height: fit-content;
+                        
+                        .submenu-sub-fashion-center-bottom-item-h{
+                          font-family: yekan;
+                          font-size: 14px;
+                          padding: 20px 10px ;
+                          text-align: right;
+                        }
+                        .submenu-sub-fashion-center-bottom-item-h-6{
+                          font-family: yekan;
+                          font-size: 12px;
+                          color: #1b1b1b;
+                          padding: 10px 5px;
+                          text-align: right;
+
+                        }
+
+                      }
+                    }
+                  }
+                }
+                .submenu-sub-gold {
+                  
+                  position: absolute;
+                  right: 25%;
+                  top: 0;
+                  width: 75%;
+                  height: 100%;
+                  display: none;
+                  overflow-y: scroll;
+                   .submenu-sub-gold-center{
+                    width: 100%;
+                    .submenu-sub-gold-center-top{
+                  
+
+                      width: 100%;
+                      height: 10%;
+                      text-align: right;
+                      padding: 10px;
+                      .submenu-sub-gold-center-top-h{
+                        /* justify-content: flex-end; */
+                        font-family: yekan;
+                        font-size: 12px;
+                      }
+                    }
+                    .submenu-sub-gold-center-bottom{
+                      width: 100%;
+                      display: flex;
+                      height: fit-content;
+                      .submenu-sub-gold-center-bottom-item{
+                        width: 25%;
+                        height: fit-content;
+                        
+                        .submenu-sub-gold-center-bottom-item-h{
+                          font-family: yekan;
+                          font-size: 14px;
+                          padding: 20px 10px ;
+                          text-align: right;
+                        }
+                        .submenu-sub-gold-center-bottom-item-h-6{
+                          font-family: yekan;
+                          font-size: 12px;
+                          color: #1b1b1b;
+                          padding: 10px 5px;
+                          text-align: right;
+
+                        }
+
+                      }
+                    }
+                  }
+                }
+                .submenu-sub-beauty {
+                  position: absolute;
+                  right: 25%;
+                  top: 0;
+                  width: 75%;
+                  height: 100%;
+                  display: none;
+                  overflow-y:scroll;
+                  .submenu-sub-beauty-center{
+                    width: 100%;
+                    .submenu-sub-beauty-center-top{
+                  
+
+                      width: 100%;
+                      height: 10%;
+                      text-align: right;
+                      padding: 10px;
+                      .submenu-sub-beauty-center-top-h{
+                        /* justify-content: flex-end; */
+                        font-family: yekan;
+                        font-size: 12px;
+                      }
+                    }
+                    .submenu-sub-beauty-center-bottom{
+                      width: 100%;
+                      display: flex;
+                      height: fit-content;
+                      .submenu-sub-beauty-center-bottom-item{
+                        width: 25%;
+                        height: fit-content;
+                        
+                        .submenu-sub-beauty-center-bottom-item-h{
+                          font-family: yekan;
+                          font-size: 14px;
+                          padding: 20px 10px ;
+                          text-align: right;
+                        }
+                        .submenu-sub-beauty-center-bottom-item-h-6{
+                          font-family: yekan;
+                          font-size: 12px;
+                          color: #1b1b1b;
+                          padding: 10px 5px;
+                          text-align: right;
+
+                        }
+
+                      }
+                    }
+                  }
+                }
+                .submenu-sub-medical {
+                  position: absolute;
+                  right: 25%;
+                  top: 0;
+                  width: 75%;
+                  height: 100%;
+                  display: none;
+                  overflow-y: scroll;
+                  .submenu-sub-medical-center{
+                    width: 100%;
+                    .submenu-sub-medical-center-top{
+                  
+
+                      width: 100%;
+                      height: 10%;
+                      text-align: right;
+                      padding: 10px;
+                      .submenu-sub-medical-center-top-h{
+                        /* justify-content: flex-end; */
+                        font-family: yekan;
+                        font-size: 12px;
+                      }
+                    }
+                    .submenu-sub-medical-center-bottom{
+                      width: 100%;
+                      display: flex;
+                      height: fit-content;
+                      .submenu-sub-medical-center-bottom-item{
+                        width: 25%;
+                        height: fit-content;
+                        
+                        .submenu-sub-medical-center-bottom-item-h{
+                          font-family: yekan;
+                          font-size: 14px;
+                          padding: 20px 10px ;
+                          text-align: right;
+                        }
+                        .submenu-sub-medical-center-bottom-item-h-6{
+                          font-family: yekan;
+                          font-size: 12px;
+                          color: #1b1b1b;
+                          padding: 10px 5px;
+                          text-align: right;
+
+                        }
+
+                      }
+                    }
+                  }
+                }
+                .submenu-sub-sport {
+                  position: absolute;
+                  right: 25%;
+                  top: 0;
+                  width: 75%;
+                  height: 100%;
+                  display: none;
+                  overflow-y: scroll;
+                  .submenu-sub-sport-center{
+                    width: 100%;
+                    .submenu-sub-sport-center-top{
+                  
+
+                      width: 100%;
+                      height: 10%;
+                      text-align: right;
+                      padding: 10px;
+                      .submenu-sub-sport-center-top-h{
+                        /* justify-content: flex-end; */
+                        font-family: yekan;
+                        font-size: 12px;
+                      }
+                    }
+                    .submenu-sub-sport-center-bottom{
+                      width: 100%;
+                      display: flex;
+                      height: fit-content;
+                      .submenu-sub-sport-center-bottom-item{
+                        width: 25%;
+                        height: fit-content;
+                        
+                        .submenu-sub-sport-center-bottom-item-h{
+                          font-family: yekan;
+                          font-size: 14px;
+                          padding: 20px 10px ;
+                          text-align: right;
+                        }
+                        .submenu-sub-sport-center-bottom-item-h-6{
+                          font-family: yekan;
+                          font-size: 12px;
+                          color: #1b1b1b;
+                          padding: 10px 5px;
+                          text-align: right;
+
+                        }
+
+                      }
+                    }
+                  }
+                }
+                .submenu-right-item-h {
+                  color: #212121;
+                  font-size: 12px;
+                  font-family: yekan;
+                }
+                .submenu-right-item-span svg {
+                  fill: #212121;
+                }
+              }
+              .mobile:hover .submenu-sub-mobile {
+                display: block;
+              }
+              .kala:hover .submenu-sub-kala {
+                display: block;
+              }
+              .barghi:hover .submenu-sub-barghi {
+                display: block;
+              }
+              .book:hover .submenu-sub-book {
+                display: block;
+              }
+              .home:hover .submenu-sub-home {
+                display: block;
+              }
+              .fashion:hover .submenu-sub-fashion {
+                display: block;
+              }
+              .gold:hover .submenu-sub-gold {
+                display: block;
+              }
+              .beauty:hover .submenu-sub-beauty {
+                display: block;
+              }
+              .medical:hover .submenu-sub-medical {
+                display: block;
+              }
+              .sport:hover .submenu-sub-sport {
+                display: block;
+              }
+              .submenu-right-item:hover {
+                background-color: white;
+                color: #ef4056;
+              }
+              .submenu-right-item:hover .submenu-right-item-h {
+                color: #ef4056;
+              }
+              .submenu-right-item:hover .submenu-right-item-span svg {
+                fill: #ef4056;
+              }
+            }
+          }
+        }
+         .menuhover:hover .submenu{
+          display: flex;
+        } 
+        div {
+          width: fit-content;
+          height: inherit;
+
+          a {
+            display: block;
+            width: fit-content;
+            height: inherit;
+
+            line-height: 40px;
+            text-decoration: none;
+            font-family: var(--fontfamily);
+            font-size: 10px;
+            color: grey;
+            padding: 0 10px;
+            transition: 300ms;
+            position: relative;
+            &:hover {
+              color: rgb(196, 17, 142);
+              font-weight: bold;
+            }
+            &::after {
+              position: absolute;
+              bottom: 0;
+              content: "";
+              width: 0;
+              height: 2px;
+              display: block;
+              background-color: red;
+              transition: 300ms;
+            }
+            &:hover::after {
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+    .menu_left {
+      width: 30%;
+      height: inherit;
+      display: flex;
+      flex-flow: row wrap;
+      justify-content: center;
+      align-items: center;
+      font-family: var(--fontfamily);
+      font: size 13px;
+      column-gap: 5px;
+      color: grey;
+      svg {
+        margin-top: -5px;
+      }
+    }
+  }
+}
+.active {
+  display: flex !important;
+  align-items: center !important;
+  font-weight: bold;
+  color: black !important;
+  svg {
+    margin-top: -5%;
+  }
+}
+.active1 {
+  display: flex !important;
+  align-items: center !important;
+
+  column-gap: 4px;
+  svg {
+    margin-top: -5%;
+  }
+}

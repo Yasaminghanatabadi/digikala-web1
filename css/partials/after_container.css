@@ -1,0 +1,24 @@
+.after-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .after-container-center{
+    width: 100%;
+    max-width: 1300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 8px;
+    column-gap: 5px;
+    .after-container-center-item{
+        width: 322px;
+        height: 240px;
+        border-radius: 8px;
+        .after-container-center-item-img{
+            width: 322px;
+            border-radius: 8px;
+        }
+    }
+  }
+}

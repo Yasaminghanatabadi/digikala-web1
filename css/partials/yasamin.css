@@ -1,0 +1,123 @@
+.yasamin {
+  width: 100%;
+  height: 480px;
+  display: flex;
+  justify-content: center;
+  padding: 10px 10px;
+  .yasamin-center {
+    width: 100%;
+    height: 450px;
+    
+    max-width: 1300px;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid lightgrey;
+    border-radius: 10px;
+    .yasamin-center-item {
+      width: 24%;
+      
+      height: 416px;
+      .yasamin-text {
+        width: 100%;
+        height: 40px;
+        padding-right: 10px;
+        line-height: 40px;
+        .yasamin-text-h {
+          font-size: 14px;
+          font-family: yekan;
+          color: #23254e;
+        }
+
+  
+      }
+      .yasamin-image {
+        width: 100%;
+        height: calc(100% - 80px);
+        display: flex;
+        flex-flow: row wrap;
+        padding: 10px;
+        
+        .yasamin-image-img-tr {
+          width: 50%;
+          height: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-left: 1px solid lightgrey;
+          border-bottom: 1px solid lightgrey;
+          img{
+            width: 129px;
+            height: 129px;
+            object-fit: cover;
+          }
+        }
+        .yasamin-image-img-tl {
+          width: 50%;
+          height: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-bottom: 1px solid lightgrey;
+          img{
+            width: 129px;
+            height: 129px;
+            object-fit: cover;
+          }
+        }
+        .yasamin-image-img-br {
+          width: 50%;
+          height: 50%;
+          
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-left: 1px solid lightgrey;
+          img{
+            width: 129px;
+            height: 129px;
+            object-fit: cover;
+          }
+        }
+        .yasamin-image-img-bl {
+          width: 50%;
+          height: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        
+          
+          img{
+            width: 129px;
+            height: 129px;
+            object-fit: cover;
+          }
+        }
+      }
+      .yasamin-more{
+        width: 100%;
+        height: 40px;
+        display: flex;
+        justify-content: center;
+        /* align-items: center; */
+        column-gap: 10px;
+        .yasamin-more-h{
+          font-size: 14px;
+          font-family: yekan;
+          color: #19bfd3;
+          line-height: 40px;
+
+        }
+        .yasamin-more-span{
+          padding-bottom: 40px;
+          line-height: 35px;
+        }
+      }
+    }
+  }
+}
+
+.border-left{
+  border-left: 1px solid lightgray;
+}

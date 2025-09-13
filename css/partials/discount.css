@@ -1,0 +1,108 @@
+.discount {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+  .discount-center {
+    width: 100%;
+    border: 1px solid lightgray;
+    border-radius: 16px;
+    max-width: 1300px;
+    border-radius: 10px;
+    padding: 10px;
+    .discount-center-top {
+      width: 100%;
+      padding-top: 20px;
+      padding-bottom: 20px;
+      display: flex;
+      justify-content: center;
+      column-gap: 10px;
+      .discount-center-top-h {
+        font-family: yekan;
+        font-size: 20px;
+        color: black;
+      }
+    }
+    .discount-center-bottom {
+      width: 100%;
+      justify-content: space-around;
+      
+      display: flex;
+      flex-flow: row wrap;
+      gap: 5px;
+
+      .discount-center-bottom-card {
+        width: 218px;
+        border: 1px solid lightgray;
+        border-radius: 8px;
+        height: 242px;
+        padding: 12px 8px;
+        .discount-center-bottom-card-top {
+          display: flex;
+          justify-content: center;
+          width: 100%;
+          .discount-center-bottom-card-top-img {
+            width: 150px;
+            height: 150px;
+          }
+        }
+        .discount-center-bottom-card-bottom {
+          margin-top: 20px;
+          width: 100%;
+          .discount-center-bottom-card-bottom-first {
+            display: flex;
+            justify-content: space-between;
+            .discount-center-bottom-card-bottom-first-h {
+              width: 35px;
+              height: 18px;
+              line-height: 18px;
+              font-family: var(--BNAZANIN);
+              font-size: 14px;
+              font-weight: 600;
+              display: block;
+              color: #fff;
+              border-radius: 10px;
+              background-color: rgb(211, 47, 47);
+
+              text-align: center !important;
+            }
+            .discount-center-bottom-card-bottom-first-price-span {
+              font-family: var(--BNAZANIN);
+              font-size: 14px;
+              color: #3f4064;
+              font-weight: 600;
+            }
+            .price_discount_price {
+              font-family: var(--BNAZANIN);
+              font-size: 14px;
+              color: #3f4064;
+              font-weight: 600;
+            }
+            .discount-center-bottom-card-bottom-secon-svg {
+              font-family: var(--BNAZANIN);
+              font-size: 14px;
+              color: #c0c2c5;
+              text-align: left;
+              padding-left: 12px;
+              font-weight: 600;
+              margin-top: 10px;
+              text-decoration: line-through;
+            }
+          }
+          .discount-center-bottom-card-bottom-second {
+            .discount-center-bottom-card-bottom-second-h {
+              font-family: var(--BNAZANIN);
+              font-size: 14px;
+              color: #c0c2c5;
+              text-align: left;
+              padding-left: 12px;
+              font-weight: 600;
+              margin-top: 10px;
+              text-decoration: line-through;
+            }
+          }
+        }
+      }
+    }
+  }
+}

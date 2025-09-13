@@ -1,0 +1,15 @@
+.footer-six{
+    width: 100%;
+    height: 100px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid lightgray;
+    .footer-six-p{
+      font-family: yekan;
+      color: gray;
+      font-size: 11px;
+    }
+  }

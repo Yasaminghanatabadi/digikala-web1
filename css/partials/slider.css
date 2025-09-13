@@ -1,0 +1,33 @@
+.slider {
+  width: 100%;
+  height: 400px;
+  background-color: #2b2b2b;
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .svg_style {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 52px;
+      width: 52px;
+      border-radius: 50%;
+    }
+  }
+
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
